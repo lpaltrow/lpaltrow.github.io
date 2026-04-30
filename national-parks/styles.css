@@ -13,7 +13,7 @@ img {
 p{
     font-size: 18px;
     line-height: 1.4;
-    font-family: "Crimson Text";
+    font-family: "Tamil Sangam MN";
 }
 
 h1, h2 {
@@ -22,7 +22,7 @@ h1, h2 {
 
 .divider {
     height: 2px;
-    background-color: #0868ac;
+    background-color: #005824;
     margin-top: 10px;
     margin-bottom: 10px;
 }
@@ -31,4 +31,42 @@ h1, h2 {
     font-size: 20px;
     line-height: 1.6;
     font-family: "Roboto";
+}
+
+img {
+    display: block;
+    margin-bottom: 2px;
+}
+
+.caption {
+    margin-top: 0;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.image-block {
+    width: 400px;
+    margin: 0 auto;   /* centers the whole block */
+}
+
+.image-block img {
+    display: block;
+    width: 100%;
+}
+
+.image-block.large {
+    width: 800px;   /* bigger version */
+}
+
+.caption {
+    text-align: left; /* left-align caption text */
+    margin: 4px 0 0 0;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.green-border {
+    border: 2px solid #005824;
+        padding: 0;
+
 }
